@@ -102,8 +102,59 @@ The next meeting will round up Chapter 2 and mark the beginning of Chapter 3.
  Minutes taken by Pardon Karimanzira. 
  The meeting took 45 minutes to complete
 
+25/11/26 Meeting minutes 
+Purpose: To discuss and prepare for the pod cast presentation based on the research project titled “Which Blocks Deserve the Cache FIFO vs LRU on a Storage Request Trace”
+
+Attendance
+
+1. Devonna Nyemba 
+2. Pamela Mugonda 
+3. Ashley Keith Ushe 
+4. Tanaka Maunga
+5. Stanley Nguluvhe 
+6. Andy Mbodza
+7. Malcom Mahlengezana
+8. Tanaka Dzitiro
+9. Pardon Karimanzira
+10. Eliwedd Muzavazi 
+11. Recaldo Chapfuwa
 
 
+Meeting Aims
 
+1. Presenting and reviewing allotted chapters.
+2. Planning and organizing pod cast.
+3. Sharing short briefings of each chapter.
 
+Discussion
 
+The group met and recorded a podcast about their research pod cast contrasting FIFO and LRU computer memory methods. Everyone talked about their designated chapter explaining the important points, goals and outcomes. They went over the project’s purpose (why the project started), prior work, research steps and system setup.
+
+Chapter Presentations
+
+Chapter 1
+1. Devonna Nyemba 
+2. Pamela Mugonda
+3. Ashley Keith Ushe 
+
+Chapter 2
+1. Tanaka Maunga
+2. Stanley Nguluvhe
+3. Andy Mbodza
+4. Malcolm Mahlengezana
+
+Chapter 3
+
+1. Tanaka Dzitiro
+2. Pardon Karimanzira
+3. Eliwedd Muzavazi 
+
+Resolutions
+
+ The podcast was well completed.
+ Everyone had the time to share their assigned sections.
+ The team agreed that the meeting fulfilled its purpose.
+
+Conclusion
+
+The meeting was held for 45 minutes. It went so smooth that the podcast recording was completed before the meeting concluded.
