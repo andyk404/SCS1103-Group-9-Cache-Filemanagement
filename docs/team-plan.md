@@ -158,3 +158,49 @@ Resolutions
 Conclusion
 
 The meeting was held for 45 minutes. It went so smooth that the podcast recording was completed before the meeting concluded.
+
+27/11/26 Meeting Minutes (Morning)
+
+Purpose: Discussing, performing, and reviewing the requirements for Practical Part A (Virtualization) and Part C (Operating System Installation) for the SCS1103 Operating Systems Concepts assignment.
+
+Attendance
+All members were present . 
+
+Meeting Aims 
+
+   A VirtualBox virtual machine was created and made ready for use.
+	Windows Operating System was installed on the virtual machine.
+	Make sure Windows was installed correctly and the virtual machine could start.
+	Share duties for screenshots, logs, report writing, and video recording.
+	Evaluate the assessment instructions and submission rules.
+
+Discussion
+
+The group met to create a virtual machine in VirtualBox, setup its hardware and installed Windows. We talked about how virtualization works, watched the disk and system setup steps and took the required screenshots and videos. Lastly, we checked the instructions to confirm Pat A and Part C were done and written down right.
+
+Tasks Completed
+
+Part A: Virtualization
+	VirtualBox was installed and set up.
+	The virtual machine was created with no problems.
+	Storage, Memory, CPU were given to the guest operating system.
+	The virtual machine was started and checked to make sure it works.
+	Virtualization ideas were discussed and understood by everyone.
+
+Part C: OS Installation
+	The Windows setup file (ISO) was attached to the virtual machine.
+	Windows installation completed.
+	Basic system settings were done.
+	User account was created.
+	The windows desktop login test passed.
+
+Resolutions
+	Managed to complete Part A duties with no issues.
+	Also managed to finish Part C Operating System installation with no problems.
+	All required screenshots and videos were taken.
+	We’ll all put the final report and work log before submitting it.
+	We all came to an agreement that all practical goals were met.
+
+Conclusion
+The meeting went smoothly and we met all the goals for the Practical Parts A and C. We managed to make the virtual machine, installed the operating system and everyone helped finish the tasks and collect the evidence we need to submit.
+Minutes taken by Eliwedd Muzavazi . 
