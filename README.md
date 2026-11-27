@@ -14,7 +14,7 @@ Objectives
 | Malcolm Mahlengezana. | N02643222D |
 | Devonna Nyemba. | N02643851V |
 | Andy Mbodza. | N02646755H |
-|Eliwedd Jnr Muzavazi. | N02652495B|
+|Eliwedd Jnr Muzavazi | N02652495B|
 | Pardon T Karimanzira | N02649947V|
 | Recaldo Chapfuwa | N02423237N |
 | Pamela Mugonda | N02536206N |
