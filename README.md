@@ -20,3 +20,4 @@ Objectives
 | Pamela Mugonda | N02536206N |
 |Kuonga T Mapako | N0230585M  |
 |Tanaka Dzitiro | N02644969Y |
+| Tanaka S Maunga | N02654214M |
