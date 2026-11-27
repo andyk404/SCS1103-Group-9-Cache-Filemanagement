@@ -203,4 +203,5 @@ Resolutions
 
 Conclusion
 The meeting went smoothly and we met all the goals for the Practical Parts A and C. We managed to make the virtual machine, installed the operating system and everyone helped finish the tasks and collect the evidence we need to submit.
+
 Minutes taken by Eliwedd Muzavazi . 
