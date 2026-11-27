@@ -204,4 +204,31 @@ Resolutions
 Conclusion
 The meeting went smoothly and we met all the goals for the Practical Parts A and C. We managed to make the virtual machine, installed the operating system and everyone helped finish the tasks and collect the evidence we need to submit.
 
-Minutes taken by Eliwedd Muzavazi . 
+Minutes taken by Eliwedd Muzavazi .
+
+26/11/26 Afternoon Meeting minutes
+
+Purpose : To record the group video on proving each member’s hands-on Windows skills. To write a report on whether LRU outperforms FIFO enough to help schools get more from existing hardware . To note that a simple comparison of basic FIFO and LRU is still needed . To note that limited cache space requires blocks to be replaced to make room for new ones . To note that it is unknown whether LRU gives more cache hits than FIFO at sizes schools could afford . To note that is unknown whether LRU  gives more cache hits than FIFO at sizes schools could afford . 
+
+Attendance  :  All members where present. 
+
+Meeting aims 
+
+1. Part A: Demonstrate and explain virtualization.
+2. Part B: Test BIOS/UEFI boot settings and explain the boot process.
+3. Part D: Test and compare FAT32, exFAT and NTFS.
+4. Complete the report, group video and contribution/problem logs.
+
+Discussion 
+
+Our group talked about using virtualization to show what we can do in Windows. We also went over testing the BIOS/UEFI boot settings and comparing FAT32, exFAT and NTFS, as well as getting our report, group video, and contribution and problem logs done. On top of that, we're curious to see whether LRU actually manages a cache better than FIFO . 
+
+Resolutions 
+
+We agreed to finish all the practical tasks we'd been given, including Parts A, B and D. We also planned to record our group video, wrap up the report and the contribution and problem logs, and compare LRU with FIFO to see which one gives better cache performance . 
+
+Final Conclusion
+
+In the end, we completed everything the project required, including the practical demonstrations, group video, report, and contribution and problem logs. Working on it helped us better understand virtualization, BIOS/UEFI, file systems and cache management. It also gave us a chance to build our hands-on computer skills and learn to work better as a team.
+
+Minutes taken by : Pardon Karimanzira
