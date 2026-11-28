@@ -23,3 +23,12 @@ Objectives
 |Ashly K Ushe | N02644846K |
 | Tanaka S Maunga | N02654214M |
 | Stanley Nguluvhe | N02653766L |
+## How to run
+Simulator (real Meta data):
+pip install pandas matplotlib
+python cache_sim.py
+Uses meta_sample_used.csv.gz, the first 1,000,000 rows of block_traces_1.csv.zst (Meta 2023 storage trace).
+
+CacheLab (graphical, synthetic workloads):
+pip install PySide6
+python cachelab.py
