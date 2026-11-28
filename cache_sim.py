@@ -59,5 +59,5 @@ def load_trace(path, limit=None):
     return df["block_id"].tolist()
 
 
-requests = load_trace("block_traces_1.csv.zst", limit=1000000)
+requests = load_trace("meta_sample_used.csv.gz", limit=None)
 experiment(requests)
